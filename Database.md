@@ -1,4 +1,5 @@
 Challenge table:
+
 | Column    | Data Type |
 | --------- | --------- |
 | Name      | varchar   |
@@ -8,6 +9,7 @@ Challenge table:
 | Order     | integer   |
 
 User table:
+
 | Column     | Data Type     |
 | ---------- | ------------- |
 | eID        | varchar       |
@@ -15,6 +17,7 @@ User table:
 | Suspended  | boolean       |
 
 Challenge_User table:
+
 | Column         | Date Type           |
 | -------------- | ------------------- |
 | eID            | varchar             |
@@ -22,6 +25,7 @@ Challenge_User table:
 | Status         | ChallengeStatusEnum |
 
 Settings table:
+
 | Column                   | Date Type   |
 | ------------------------ | ----------- |
 | ShowNotStartedChallenges | boolean     |
