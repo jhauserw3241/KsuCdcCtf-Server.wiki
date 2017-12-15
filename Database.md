@@ -26,6 +26,7 @@ Settings table:
 
 | Column                   | Date Type   |
 | ------------------------ | ----------- |
-| ShowNotStartedChallenges | boolean     |
+| Option                   | varchar     |
+| Setting                  | boolean     |
 
 PrivilegeEnum: Admin, Member (default)
