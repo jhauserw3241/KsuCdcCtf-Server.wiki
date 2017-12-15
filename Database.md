@@ -1,4 +1,4 @@
-Challenge table:
+Challenges table:
 
 | Column     | Data Type |
 | ---------- | --------- |
@@ -7,7 +7,7 @@ Challenge table:
 | Clue       | varchar   |
 | Number     | integer   |
 
-User table:
+Users table:
 
 | Column     | Data Type     |
 | ---------- | ------------- |
