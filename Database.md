@@ -26,7 +26,7 @@ Settings table:
 
 | Column                   | Date Type   |
 | ------------------------ | ----------- |
-| Option                   | varchar     |
+| Name                     | varchar     |
 | Setting                  | boolean     |
 
 PrivilegeEnum: Admin, Member (default)
