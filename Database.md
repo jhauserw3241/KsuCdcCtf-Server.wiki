@@ -1,11 +1,11 @@
 Challenge table:
 
-| Column    | Data Type |
-| --------- | --------- |
-| Name      | varchar   |
-| Flag      | varchar   |
-| Clue      | varchar   |
-| Order     | integer   |
+| Column     | Data Type |
+| ---------- | --------- |
+| Name       | varchar   |
+| Flag       | varchar   |
+| Clue       | varchar   |
+| Number     | integer   |
 
 User table:
 
