@@ -5,7 +5,7 @@ Challenges table:
 | Name       | varchar   |
 | Flag       | varchar   |
 | Clue       | varchar   |
-| Number     | integer   |
+| Num        | integer   |
 
 Users table:
 
