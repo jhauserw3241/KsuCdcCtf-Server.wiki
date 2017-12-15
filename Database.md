@@ -5,7 +5,6 @@ Challenge table:
 | Name      | varchar   |
 | Flag      | varchar   |
 | Clue      | varchar   |
-| Completed | boolean   |
 | Order     | integer   |
 
 User table:
@@ -22,7 +21,6 @@ Challenge_User table:
 | -------------- | ------------------- |
 | eID            | varchar             |
 | Challenge Name | varchar             |
-| Status         | ChallengeStatusEnum |
 
 Settings table:
 
@@ -31,5 +29,3 @@ Settings table:
 | ShowNotStartedChallenges | boolean     |
 
 PrivilegeEnum: Admin, Member (default)
-
-ChallengeStatusEnum: In Progress, Done, Removed, NULL (default)
