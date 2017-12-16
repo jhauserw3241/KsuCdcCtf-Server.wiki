@@ -2,6 +2,7 @@ This page will define the actions that people can take when they are trying to i
 
 Scoreboard page:
 * Get user names and scores
+* Send the user names and scores to the CDC virtual environment
 
 Challenges page:
 * Post flag to user's profile (this is how user's show they are done with a challenge)
