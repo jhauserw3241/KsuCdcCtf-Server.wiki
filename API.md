@@ -24,3 +24,11 @@ Login page:
 * Sign up new user (admin only)
 * Log in current user
 * Logout current user
+
+Example object being passed between server and client: (JSON object)
+{
+    {'action':'add'},
+    {'name':'Test'},
+    {'flag':'answer'},
+    {'clue':'lorum ipsum'}
+}
