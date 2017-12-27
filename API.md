@@ -1,11 +1,11 @@
-This page will define the actions that people can take when they are trying to interact with the database for the scoring website.
+This page defines the actions that people can take when they are trying to interact with the database for the scoring website.
 
 Scoreboard page:
 * Get user names and scores
 * Send the user names and scores to the CDC virtual environment
 
 Challenges page:
-* Post flag to user's profile (this is how user's show they are done with a challenge)
+* Post flag to user's profile (this is how users show they are done with a challenge)
 * Get the list of challenges
 * Get the status of each challenge for the current user
 * Edit a challenge (admin only)
@@ -17,7 +17,7 @@ Challenges page:
 Users page: (admin only)
 * Promote user to admin
 * Remove user from database
-* Suspend user's account (only possible if the account was activate)
+* Suspend user's account (only possible if the account was active)
 * Re-activate user's account (only possible if the account was suspended)
 
 Login page:
